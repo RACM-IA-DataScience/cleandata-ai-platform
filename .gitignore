@@ -1,0 +1,23 @@
+# Python / Backend
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Node.js / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+.vite/
+
+# Variables de entorno
+.env
+.env.*
+
+# Archivos temporales y datasets de prueba generados
+*.log
+.DS_Store
+Thumbs.db
