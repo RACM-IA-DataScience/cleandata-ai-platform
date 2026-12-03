@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="RACM — CleanData.AI: SaaS de Limpieza y Analítica" width="100%" />
+</p>
+
 # 🧹 CleanData.AI — Plataforma SaaS de Limpieza y Visualización de Datos (`cleandata-ai-platform`)
 
 **Autor:** Roberto Alejandro Chagra Martínez  
